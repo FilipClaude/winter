@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-11-29T13:58:58.495Z",
+  "fetchedAt": "2026-11-30T16:37:31.810Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -49,16 +49,6 @@
       "status": "vorbei"
     },
     {
-      "id": "032H38BONC000000VS5489BUVSGKI48U",
-      "kickoff": "2026-11-10T18:00:00Z",
-      "home": false,
-      "opponent": "TSV Neuried U17",
-      "competition": "Pokale",
-      "league": "U17 (B-Jun.) Kreissparkassenfussballcup",
-      "location": "",
-      "status": "vorbei"
-    },
-    {
       "id": "031HDE9K88000000VS5489BUVSJ4CRAP",
       "kickoff": "2026-11-14T14:00:00Z",
       "home": false,
@@ -87,6 +77,16 @@
       "league": "U 17 (B-Jun.) Landesliga Bayern Süd",
       "location": "",
       "status": "vorbei"
+    },
+    {
+      "id": "032H38BONC000000VS5489BUVSGKI48U",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "home": false,
+      "opponent": "TSV Neuried U17",
+      "competition": "Pokale",
+      "league": "U17 (B-Jun.) Kreissparkassenfussballcup",
+      "location": "Sportanlage Neuried, Kunstrasen, Am Sportpark 8, 82061 Neuried",
+      "status": "geplant"
     },
     {
       "id": "031HDE9UP4000000VS5489BUVSJ4CRAP",
