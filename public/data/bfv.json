@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-12-04T05:45:15.872Z",
+  "fetchedAt": "2026-12-05T14:01:58.209Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -96,7 +96,7 @@
       "competition": "Meisterschaften",
       "league": "U 17 (B-Jun.) Landesliga Bayern Süd",
       "location": "",
-      "status": "geplant"
+      "status": "vorbei"
     },
     {
       "id": "032QGHH2D4000000VS5489BTVSIO88SN",
@@ -106,7 +106,7 @@
       "competition": "Freundschaftsspiele",
       "league": "FS/BJ/B-FS/B-OB/1",
       "location": "BSA Hans-Dietrich-Genscher-Straße - Platz 1, Hans-Dietrich-Genscher-Straße 11 - 15, 81249 München",
-      "status": "geplant"
+      "status": "vorbei"
     },
     {
       "id": "031HDE9KPG000000VS5489BUVSJ4CRAP",
