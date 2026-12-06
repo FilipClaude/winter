@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-12-05T14:01:58.209Z",
+  "fetchedAt": "2026-12-06T14:12:51.500Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -355,12 +355,12 @@
     {
       "position": 7,
       "team": "SV Wacker Burghausen",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "drawn": 3,
-      "lost": 5,
-      "goals": "27:29",
-      "diff": -2,
+      "lost": 6,
+      "goals": "27:30",
+      "diff": -3,
       "points": 21,
       "own": false
     },
@@ -379,13 +379,13 @@
     {
       "position": 9,
       "team": "ASV Cham",
-      "played": 13,
-      "won": 4,
+      "played": 14,
+      "won": 5,
       "drawn": 4,
       "lost": 5,
-      "goals": "27:21",
-      "diff": 6,
-      "points": 16,
+      "goals": "28:21",
+      "diff": 7,
+      "points": 19,
       "own": false
     },
     {
