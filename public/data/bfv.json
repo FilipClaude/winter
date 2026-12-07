@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-12-06T14:12:51.500Z",
+  "fetchedAt": "2026-12-07T00:46:26.458Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -342,6 +342,18 @@
     },
     {
       "position": 6,
+      "team": "SpVgg Ansbach",
+      "played": 15,
+      "won": 7,
+      "drawn": 2,
+      "lost": 6,
+      "goals": "27:25",
+      "diff": 2,
+      "points": 23,
+      "own": false
+    },
+    {
+      "position": 7,
       "team": "FV Illertissen",
       "played": 14,
       "won": 7,
@@ -353,7 +365,7 @@
       "own": false
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "SV Wacker Burghausen",
       "played": 15,
       "won": 6,
@@ -362,18 +374,6 @@
       "goals": "27:30",
       "diff": -3,
       "points": 21,
-      "own": false
-    },
-    {
-      "position": 8,
-      "team": "SpVgg Ansbach",
-      "played": 14,
-      "won": 6,
-      "drawn": 2,
-      "lost": 6,
-      "goals": "23:22",
-      "diff": 1,
-      "points": 20,
       "own": false
     },
     {
@@ -390,38 +390,38 @@
     },
     {
       "position": 10,
-      "team": "FC Stätzling",
-      "played": 13,
-      "won": 3,
-      "drawn": 4,
-      "lost": 6,
-      "goals": "15:21",
-      "diff": -6,
-      "points": 13,
+      "team": "TSV 1860 Rosenheim 3",
+      "played": 15,
+      "won": 4,
+      "drawn": 2,
+      "lost": 9,
+      "goals": "20:40",
+      "diff": -20,
+      "points": 14,
       "own": false
     },
     {
       "position": 11,
-      "team": "SV Olympiadorf München",
+      "team": "FC Stätzling",
       "played": 14,
-      "won": 4,
-      "drawn": 0,
-      "lost": 10,
-      "goals": "15:40",
-      "diff": -25,
-      "points": 12,
+      "won": 3,
+      "drawn": 4,
+      "lost": 7,
+      "goals": "16:24",
+      "diff": -8,
+      "points": 13,
       "own": false
     },
     {
       "position": 12,
-      "team": "TSV 1860 Rosenheim 3",
-      "played": 14,
-      "won": 3,
-      "drawn": 2,
-      "lost": 9,
-      "goals": "17:39",
-      "diff": -22,
-      "points": 11,
+      "team": "SV Olympiadorf München",
+      "played": 15,
+      "won": 4,
+      "drawn": 0,
+      "lost": 11,
+      "goals": "18:44",
+      "diff": -26,
+      "points": 12,
       "own": false
     },
     {
