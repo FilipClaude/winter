@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-12-07T00:46:26.458Z",
+  "fetchedAt": "2026-12-10T20:37:35.448Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -115,7 +115,7 @@
       "opponent": "SpVgg Landshut",
       "competition": "Meisterschaften",
       "league": "U 17 (B-Jun.) Landesliga Bayern Süd",
-      "location": "Georg Heide Stadion Planegg, Hofmarkstr. 51, 82152 Planegg",
+      "location": "",
       "status": "geplant"
     },
     {
