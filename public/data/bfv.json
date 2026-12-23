@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "fetchedAt": "2026-12-22T12:27:02.553Z",
+  "fetchedAt": "2026-12-23T12:00:51.441Z",
   "team": {
     "name": "SV Planegg-Krailling",
     "url": "https://www.bfv.de/mannschaften/sv-planegg-krailling/016PAD8FHK000000VV0AG811VTE5EA5R",
@@ -146,6 +146,16 @@
       "competition": "Freundschaftsspiele",
       "league": "FS/BJ/L-FS/BAY/1",
       "location": "Sportanlage Planegg, Kunstrasen, Hofmarkstr. 51, 82152 Planegg",
+      "status": "geplant"
+    },
+    {
+      "id": "0333FMRRE4000000VS5489BTVUE3G84H",
+      "kickoff": "2027-02-14T09:30:00Z",
+      "home": false,
+      "opponent": "FC Deisenhofen U16",
+      "competition": "Freundschaftsspiele",
+      "league": "FS/BJ/B-FS/B-OB/1",
+      "location": "Sportanlage Deisenhofen, Kunstrasen 2, Am Sportplatz 22, 82041 Oberhaching",
       "status": "geplant"
     },
     {
